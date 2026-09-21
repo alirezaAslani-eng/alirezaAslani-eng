@@ -24,5 +24,6 @@ with over 2 years of experience. I care deeply about clean code and follow princ
 - Performance optimization with tools like Lighthouse and Profiler
   
 ## My plan for the future 
-- Learn Docker and Redux
+- Learn Prompt Engineering & Using AI
+- Unit Test
 - Develop a professional portfolio website with Next.js and Tailwind CSS based on a Figma design
