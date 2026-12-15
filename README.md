@@ -26,4 +26,5 @@ with over 2 years of experience. I care deeply about clean code and follow princ
 ## My plan for the future 
 - Learn Prompt Engineering & Using AI
 - Unit Test
-- Develop a professional portfolio website with Next.js and Tailwind CSS based on a Figma design
+- Develop a professional portfolio website by prompt engineering skills
+- Learn [GSAP](https://gsap.com)
