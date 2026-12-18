@@ -28,3 +28,4 @@ with over 2 years of experience. I care deeply about clean code and follow princ
 - Unit Test
 - Develop a professional portfolio website by prompt engineering skills
 - Learn [GSAP](https://gsap.com)
+- Learn perfessional Task Management 
